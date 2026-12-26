@@ -10,6 +10,25 @@ local function apply_skin(player, enabled)
 	mcl_skins.update_player_skin(player)
 end
 
+-- Scale only the native cape, keeping Mineclonia's animated rotation.
+local previous_cape = setmetatable({}, {__mode = "k"})
+local function set_cape(player, enabled)
+	if enabled then
+		local current = player:get_bone_override("Cape") or {}
+		if not previous_cape[player] then
+			previous_cape[player] = current
+		end
+		player:set_bone_override("Cape", {
+			position = current.position,
+			rotation = current.rotation,
+			scale = {vec = vector.new(1.65, 1.78, 1.15), absolute = false},
+		})
+	elseif previous_cape[player] then
+		player:set_bone_override("Cape", previous_cape[player])
+		previous_cape[player] = nil
+	end
+end
+
 function sttalis_reaper.activate(player)
 	if not player or player:get_player_name() ~= sttalis_reaper.name then
 		return
@@ -17,6 +36,7 @@ function sttalis_reaper.activate(player)
 	sttalis_reaper.state.enabled = true
 	sttalis_reaper.save_state(sttalis_reaper.state)
 	apply_skin(player, true)
+	set_cape(player, true)
 	core.log("action", "[sttalis_reaper] Activated for STTaLIs")
 end
 
@@ -26,6 +46,7 @@ function sttalis_reaper.deactivate(player)
 	end
 	sttalis_reaper.state.enabled = false
 	sttalis_reaper.save_state(sttalis_reaper.state)
+	set_cape(player, false)
 	apply_skin(player, false)
 	core.log("action", "[sttalis_reaper] Deactivated for STTaLIs")
 end

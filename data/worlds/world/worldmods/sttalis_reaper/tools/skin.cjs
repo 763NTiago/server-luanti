@@ -82,5 +82,17 @@ for(let i=0;i<4;i++){
     return [y>44?'10111b':iron,-Math.floor(a*4)-10];
   });
 }
+// Native Cape mesh: both faces share the final 8x12 UV cell.
+panel(56,20,32,48,(x,y)=>{
+  const a=Math.abs(x-15.5);
+  const hem=[39,44,42,46,40,43,47,45,42,46,41,44,39,45,42,38];
+  if(y>=hem[x>>1] || (y>34 && (x===5||x===24)))return null;
+  const pleat=[-13,-6,4,9,2,-4,-8,-14][(x+Math.floor(Math.sin(y/8+x/6)*1.5)+8)%8];
+  const collar=y+Math.floor(a*.37);
+  if(collar<9)return [collar===7?'686171':'292836',pleat];
+  if(a>14)return ['491926',pleat];
+  if(cross(a,Math.abs(y-21)*.84))return ['a41d31',pleat*2+(y%7===0?-13:0)];
+  return ['232231',pleat-(y>35?6:0)];
+});
 execFileSync('convert',['-size','256x128','-depth','8','rgba:-','-strip',
   'PNG32:'+path.join(__dirname,'../textures/sttalis_reaper_skin.png')],{input:rgba});
