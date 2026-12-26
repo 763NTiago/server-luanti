@@ -1,0 +1,6 @@
+# Amount of TNT sticks that can fit into one stack
+mcl_tnt_sticks.stack_max (TNT stick maximum stack count) int 16 1 64
+
+# Amount of TNT sticks that get crafted from the recipe for regular TNT sticks.
+# Set to 0 to make TNT sticks uncraftable (unavailable in survival mode).
+mcl_tnt_sticks.craft_output (TNT stick crafting output) int 2 0 64

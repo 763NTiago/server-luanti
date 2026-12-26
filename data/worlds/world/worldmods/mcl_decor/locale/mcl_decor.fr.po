@@ -1,0 +1,600 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Luanti textdomain mcl_decor x.x.x\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-08 07:36+0000\n"
+"PO-Revision-Date: 2026-03-08 07:36+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: ltt_convert 0.2.1\n"
+
+msgid "Mineclonia Furniture & Decorations"
+msgstr ""
+
+msgid "Adds a variety of functional furniture and decorative blocks to Mineclonia and VoxeLibre (ex. MineClone2)"
+msgstr ""
+
+msgid "Checkerboard Tile"
+msgstr "Carreau en damier"
+
+msgid "Checkerboard Stair"
+msgstr "Escalier en damier"
+
+msgid "Checkerboard Slab"
+msgstr "Dalle en damier"
+
+msgid "Double Checkerboard Slab"
+msgstr "Double dalle en damier"
+
+msgid "@1 (closed)"
+msgstr "@1 (fermé)"
+
+msgid "@1 Stair"
+msgstr "Escalier en @1 "
+
+msgid "@1 Slab"
+msgstr "Dalle en @1"
+
+msgid "Double @1 Slab"
+msgstr "Double dalle en @1"
+
+msgid "White Armchair"
+msgstr "Fauteuil blanc"
+
+msgid "White Curtains"
+msgstr "Rideaux blanc"
+
+msgid "White Planks"
+msgstr "Planches blanches"
+
+msgid "White Fence"
+msgstr "Barrière blanche"
+
+msgid "White Fence Gate"
+msgstr "Portillon blanc"
+
+msgid "Grey Armchair"
+msgstr "Fauteuil gris"
+
+msgid "Grey Curtains"
+msgstr "Rideaux gris"
+
+msgid "Grey Planks"
+msgstr "Planches grise"
+
+msgid "Grey Fence"
+msgstr "Barrière grise"
+
+msgid "Grey Fence Gate"
+msgstr "Portillon gris"
+
+msgid "Light Grey Armchair"
+msgstr "Fauteuil gris cLair"
+
+msgid "Light Grey Curtains"
+msgstr "Rideaux gris clair"
+
+msgid "Light Grey Planks"
+msgstr "Planches gris clair"
+
+msgid "Light Grey Fence"
+msgstr "Barrière gris clair"
+
+msgid "Light Grey Fence Gate"
+msgstr "Portillon gris clair"
+
+msgid "Black Armchair"
+msgstr "Fauteuil noir"
+
+msgid "Black Curtains"
+msgstr "Rideaux noir"
+
+msgid "Black Planks"
+msgstr "Planches noire"
+
+msgid "Black Fence"
+msgstr "Barrière noire"
+
+msgid "Black Fence Gate"
+msgstr "Portillon noir"
+
+msgid "Red Armchair"
+msgstr "Fauteuil rouge"
+
+msgid "Red Curtains"
+msgstr "Rideaux rouge"
+
+msgid "Red Planks"
+msgstr "Planches rouge"
+
+msgid "Red Fence"
+msgstr "Barrière rouge"
+
+msgid "Red Fence Gate"
+msgstr "Portillon rouge"
+
+msgid "Yellow Armchair"
+msgstr "Fauteuil jaune"
+
+msgid "Yellow Curtains"
+msgstr "Rideaux jaune"
+
+msgid "Yellow Planks"
+msgstr "Planches jaune"
+
+msgid "Yellow Fence"
+msgstr "Barrière jaune"
+
+msgid "Yellow Fence Gate"
+msgstr "Portillon jaune"
+
+msgid "Green Armchair"
+msgstr "Fauteuil vert"
+
+msgid "Green Curtains"
+msgstr "Rideaux vert"
+
+msgid "Green Planks"
+msgstr "Planches verte"
+
+msgid "Green Fence"
+msgstr "Barrière verte"
+
+msgid "Green Fence Gate"
+msgstr "Portillon vert"
+
+msgid "Cyan Armchair"
+msgstr "Fauteuil cyan"
+
+msgid "Cyan Curtains"
+msgstr "Rideaux cyan"
+
+msgid "Cyan Planks"
+msgstr "Planches cyan"
+
+msgid "Cyan Fence"
+msgstr "Barrière cyan"
+
+msgid "Cyan Fence Gate"
+msgstr "Portillon cyan"
+
+msgid "Blue Armchair"
+msgstr "Fauteuil bleu"
+
+msgid "Blue Curtains"
+msgstr "Rideaux bleu"
+
+msgid "Blue Planks"
+msgstr "Planches bleu"
+
+msgid "Blue Fence"
+msgstr "Barrière bleue"
+
+msgid "Blue Fence Gate"
+msgstr "Portillon bleu"
+
+msgid "Magenta Armchair"
+msgstr "Fauteuil magenta"
+
+msgid "Magenta Curtains"
+msgstr "Rideaux magenta"
+
+msgid "Magenta Planks"
+msgstr "Planches magenta"
+
+msgid "Magenta Fence"
+msgstr "Barrière magenta"
+
+msgid "Magenta Fence Gate"
+msgstr "Portillon magenta"
+
+msgid "Orange Armchair"
+msgstr "Fauteuil orange"
+
+msgid "Orange Curtains"
+msgstr "Rideaux orange"
+
+msgid "Orange Planks"
+msgstr "Planches orange"
+
+msgid "Orange Fence"
+msgstr "Barrière orange"
+
+msgid "Orange Fence Gate"
+msgstr "Portillon orange"
+
+msgid "Purple Armchair"
+msgstr "Fauteuil violet"
+
+msgid "Purple Curtains"
+msgstr "Rideaux violet"
+
+msgid "Purple Planks"
+msgstr "Planches violette"
+
+msgid "Purple Fence"
+msgstr "Barrière violette"
+
+msgid "Purple Fence Gate"
+msgstr "Portillon violet"
+
+msgid "Brown Armchair"
+msgstr "Fauteuil marron"
+
+msgid "Brown Curtains"
+msgstr "Rideaux marron"
+
+msgid "Brown Planks"
+msgstr "Planches marron"
+
+msgid "Brown Fence"
+msgstr "Barrière marron"
+
+msgid "Brown Fence Gate"
+msgstr "Portillon marron"
+
+msgid "Pink Armchair"
+msgstr "Fauteuil rose"
+
+msgid "Pink Curtains"
+msgstr "Rideaux rose"
+
+msgid "Pink Planks"
+msgstr "Planches rose"
+
+msgid "Pink Fence"
+msgstr "Barrière rose"
+
+msgid "Pink Fence Gate"
+msgstr "Portillon rose"
+
+msgid "Lime Armchair"
+msgstr "Fauteuil vert clair"
+
+msgid "Lime Curtains"
+msgstr "Rideaux vert clair"
+
+msgid "Lime Planks"
+msgstr "Planches vert clair"
+
+msgid "Lime Fence"
+msgstr "Barrière vert clair"
+
+msgid "Lime Fence Gate"
+msgstr "Portillon vert clair"
+
+msgid "Light Blue Armchair"
+msgstr "Fauteuil bleu clair"
+
+msgid "Light Blue Curtains"
+msgstr "Rideaux bleu clair"
+
+msgid "Light Blue Planks"
+msgstr "Planches bleu clair"
+
+msgid "Light Blue Fence"
+msgstr "Barrière bleu clair"
+
+msgid "Light Blue Fence Gate"
+msgstr "Portillon bleu clair"
+
+msgid "Fridge opens"
+msgstr "Le réfrigérateur s'ouvre"
+
+msgid "Fridge closes"
+msgstr "Le réfrigérateur se ferme"
+
+msgid "Curtain moves"
+msgstr "Le rideau bouge"
+
+msgid "Counter"
+msgstr "Comptoir"
+
+msgid "Sticks"
+msgstr "Bâtons"
+
+msgid "Bass guitar"
+msgstr "Guitare basse"
+
+msgid "Bass drum"
+msgstr "Grosse caisse"
+
+msgid "Snare drum"
+msgstr "Caisse claire"
+
+msgid "Bell"
+msgstr "Cloche"
+
+msgid "Flute"
+msgstr "Flûte"
+
+msgid "Chime"
+msgstr "Carillon"
+
+msgid "Guitar"
+msgstr "Guitare"
+
+msgid "Xylophone"
+msgstr "Xylophone"
+
+msgid "Iron xylophone"
+msgstr "Xylophone en fer"
+
+msgid "Cow bell"
+msgstr "Clarine"
+
+msgid "Didgeridoo"
+msgstr "Didgeridoo"
+
+msgid "Square wave"
+msgstr "Onde carrée"
+
+msgid "Banjo"
+msgstr "Banjo"
+
+msgid "Electric piano"
+msgstr "Synthéthiseur"
+
+msgid "Piano"
+msgstr "Piano"
+
+msgid "Doorbell"
+msgstr "Sonnette"
+
+msgid "Instrument: @1"
+msgstr "Instrument : @1"
+
+msgid "Plays a melody when rung"
+msgstr "Joue une mélodie quand on sonne"
+
+msgid "A doorbell is a button-like musical block which plays a melody when rung, allowing the visitors to notify the owner of their arrival."
+msgstr "Une sonnette est un bloc musical semblable à un bouton qui joue une mélodie quand on la sonne, permettant aux visiteurs de notifier le propriétaire de leur arrivée."
+
+msgid "To ring the doorbell, rightclick it. Doorbell plays a different instrument based on which additional ingredient (beside a wood plank and Redstone Dust) was added when crafting it:"
+msgstr "Pour sonner, faites un clic droit. La sonnette joue un instrument différent selon l'ingrédient additionel (hormis la planche en bois et la Redstone) qui est ajoutée au moment de la fabrication."
+
+msgid "Wood"
+msgstr "Bois"
+
+msgid "@1 or @2"
+msgstr "@1 ou @2"
+
+msgid "Nothing"
+msgstr "Rien"
+
+msgid "The melody played by the doorbell can be configured through modifying the mod.conf file."
+msgstr "La mélodie jouée par la sonnette peut être configurée en modifiant le fichier mod.conf."
+
+msgid "Fridge"
+msgstr "Réfrigérateur"
+
+msgid "54 inventory slots"
+msgstr ""
+
+msgid "Fridges are containers which provide 54 inventory slots."
+msgstr ""
+
+msgid "To access its inventory, rightclick it. When broken, the items will drop out."
+msgstr "Pour accéder à son inventaire, faites un clic droit. S'il est cassé, les objets tomberont."
+
+msgid "Inventory"
+msgstr "Inventaire"
+
+msgid "Oak Hedge"
+msgstr "Haie de chêne"
+
+msgid "Dark Oak Hedge"
+msgstr "Haie de chêne noir"
+
+msgid "Jungle Hedge"
+msgstr "Haie d'acajou"
+
+msgid "Acacia Hedge"
+msgstr "Haie d'acacia"
+
+msgid "Spruce Hedge"
+msgstr "Haie de sapin"
+
+msgid "Birch Hedge"
+msgstr "Haie de bouleau"
+
+msgid "Mangrove Hedge"
+msgstr "Haie de palétuvier"
+
+msgid "Cherry Hedge"
+msgstr "Haie de cerisier"
+
+msgid "Azalea Hedge"
+msgstr "Haie d'azalées"
+
+msgid "Flowering Azalea Hedge"
+msgstr "Haie d'azalées en fleur"
+
+msgid "Pale Oak Hedge"
+msgstr ""
+
+msgid "Oven"
+msgstr "Four de cuisson"
+
+msgid "Recipe book"
+msgstr "Livre de recettes"
+
+msgid "Cooks food faster than furnace"
+msgstr "Cuit la nourriture plus vite que le four"
+
+msgid "Ovens cook several items, using a furnace fuel, into something else, but twice as fast as a normal furnace and have quadrice slots for result than smoker"
+msgstr "Les fours de cuisson cuisent plusieurs objets, avec du combustible, en autre chose, mais deux fois plus vite qu'un four classique et ont quatre fois plus d'emplacements que les fumoirs."
+
+msgid "Use the oven to open the furnace menu."
+msgstr "Utilisez le four de cuisson pour ouvrir le menu du four."
+
+msgid "Place a furnace fuel in the lower slot and the source material in the upper slot."
+msgstr "Placez du combustible dans l'emplacement inférieur et les choses à cuire dans l'emplacement supérieur."
+
+msgid "The oven will slowly use its fuel to smelt the item."
+msgstr "Le four de cuisson va lentement utiliser son combustible pour cuire l'objet."
+
+msgid "The result will be placed into one of the output slots at the right side."
+msgstr "Le résultat sera placé dans un des emplacements sur le côté droit."
+
+msgid "Use the recipe book to see what foods you can smelt, what you can use as fuel and how long it will burn."
+msgstr "Utilisez le livre de recettes pour voir quelles nourritures vous pouvez cuire, ce que vous pouvez utiliser comme combustible, et le temps de cuisson."
+
+msgid "Active Oven"
+msgstr "Four de cuisson actif"
+
+msgid "Gravel Path"
+msgstr "Chemin de gravier"
+
+msgid "Cobblestone Path"
+msgstr "Chemin de pierre"
+
+msgid "Stone Path"
+msgstr "Chemin de roche"
+
+msgid "Granite Path"
+msgstr "Chemin de granite"
+
+msgid "Andesite Path"
+msgstr "Chemin d'andésite"
+
+msgid "Diorite Path"
+msgstr "Chemin de diorite"
+
+msgid "Netherrack Path"
+msgstr "Chemin de netherrack"
+
+msgid "Deepslate Path"
+msgstr "Chemin d'ardoise des abîmes"
+
+msgid "Cobbled Deepslate Path"
+msgstr "Chemin de pierre des abîmes"
+
+msgid "Tuff Path"
+msgstr "Chemin de tuf"
+
+msgid "Plate"
+msgstr ""
+
+msgid "Plates are decorative blocks on which items can be placed."
+msgstr ""
+
+msgid "Just place any item on the plate. Use the plate again to retrieve the item."
+msgstr ""
+
+msgid "Table Lamp"
+msgstr "Lampe de table"
+
+msgid "Oak Chair"
+msgstr "Chaise en chêne"
+
+msgid "Oak Table"
+msgstr "Table en chêne"
+
+msgid "Oak Slab Table"
+msgstr "Table basse en chêne"
+
+msgid "Dark Oak Chair"
+msgstr "Chaise en chêne Noir"
+
+msgid "Dark Oak Table"
+msgstr "Table en chêne Noir"
+
+msgid "Dark Oak Slab Table"
+msgstr "Table basse en chêne noir"
+
+msgid "Jungle Chair"
+msgstr "Chaise en acajou"
+
+msgid "Jungle Table"
+msgstr "Table en acajou"
+
+msgid "Jungle Slab Table"
+msgstr "Table basse en acajou"
+
+msgid "Spruce Chair"
+msgstr "Chaise en sapin"
+
+msgid "Spruce Table"
+msgstr "Table en sapin"
+
+msgid "Spruce Slab Table"
+msgstr "Table basse en sapin"
+
+msgid "Acacia Chair"
+msgstr "Chaise en Acacia"
+
+msgid "Acacia Table"
+msgstr "Table en acacia"
+
+msgid "Acacia Slab Table"
+msgstr "Table basse en acacia"
+
+msgid "Birch Chair"
+msgstr "Chaise en bouleau"
+
+msgid "Birch Table"
+msgstr "Table en bouleau"
+
+msgid "Birch Slab Table"
+msgstr "Table basse en bouleau"
+
+msgid "Mangrove Chair"
+msgstr "Chaise en palétuvier"
+
+msgid "Mangrove Table"
+msgstr "Table en palétuvier"
+
+msgid "Mangrove Slab Table"
+msgstr "Table basse en palétuvier"
+
+msgid "Cherry Chair"
+msgstr "Chaise en cerisier"
+
+msgid "Cherry Table"
+msgstr "Table en cerisier"
+
+msgid "Cherry Slab Table"
+msgstr "Table basse en cerisier"
+
+msgid "Bamboo Chair"
+msgstr "Chaise en bambou"
+
+msgid "Bamboo Table"
+msgstr "Table en bambou"
+
+msgid "Bamboo Slab Table"
+msgstr "Table basse en bambou"
+
+msgid "Crimson Chair"
+msgstr "Chaise carmin"
+
+msgid "Crimson Table"
+msgstr "Table carmin"
+
+msgid "Crimson Slab Table"
+msgstr "Table basse carmin"
+
+msgid "Warped Chair"
+msgstr "Chaise biscornue"
+
+msgid "Warped Table"
+msgstr "Table biscornue"
+
+msgid "Warped Slab Table"
+msgstr "Table basse biscornue"
+
+msgid "Pale Oak Chair"
+msgstr ""
+
+msgid "Pale Oak Table"
+msgstr ""
+
+msgid "Pale Oak Slab Table"
+msgstr ""
+

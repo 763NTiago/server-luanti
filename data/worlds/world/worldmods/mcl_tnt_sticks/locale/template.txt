@@ -1,0 +1,7 @@
+# textdomain: mcl_tnt_sticks
+TNT Stick=
+Explodes on impact=
+Sticky TNT Stick=
+Sticks to surfaces and explodes after 4 seconds=
+Fire TNT Stick=
+Explodes on impact and ignites nearby blocks=

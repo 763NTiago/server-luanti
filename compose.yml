@@ -1,0 +1,14 @@
+services:
+  luanti:
+    image: lscr.io/linuxserver/luanti:5.18.1-ls58
+    container_name: luanti
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: America/Sao_Paulo
+      CLI_ARGS: "--gameid mineclonia --worldname world --port 30000"
+    volumes:
+      - ./data:/config/.minetest
+    ports:
+      - "30000:30000/udp"
+    restart: unless-stopped

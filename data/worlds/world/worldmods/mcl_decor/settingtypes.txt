@@ -1,0 +1,19 @@
+# How chair and table legs are supposed to be textured.
+# * classic: old horizontal wood planks texture
+# * vertical: wood planks texture rotated 90° to be vertical
+# * tree: tree log/bark texture (vertical)
+mcl_decor_furniture_leg_style (Furniture leg style) enum tree classic,vertical,tree
+
+# How chair backs are supposed to be textured.
+# * classic: old horizontal wood planks texture
+# * vertical: wood planks texture rotated 90° to be vertical
+# * tree: tree log/bark texture (vertical)
+mcl_decor_chair_back_style (Chair back style) enum classic classic,vertical,tree
+
+# The time in seconds before you can ring a doorbell once more
+mcl_decor_doorbell_timeout (Doorbell timeout) float 3.0 0.0
+
+# Defines the melody played by the doorbells (list of noteblock param2s, or how much you rightclicked each one of them)
+# Values 0-24 are valid
+# Example: "12,7,12,12,0,14,15,15,12,12,12" is Ievan Polkka :)
+mcl_decor_melody (Doorbell melody) string "14,8,1,4,6,10"

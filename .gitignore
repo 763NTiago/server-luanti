@@ -1,0 +1,6 @@
+# Server logs may contain player identifiers and connection details.
+/data/debug.txt
+
+# Runtime databases contain account credentials, player records, or mutable state.
+/data/worlds/world/*.sqlite*
+/data/worlds/world/auth.txt*

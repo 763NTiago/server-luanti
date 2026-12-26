@@ -1,0 +1,17 @@
+{
+  "languages": {
+    "Lua": {
+      "format_on_save": "off",
+      "hard_tabs": true,
+      "tab_size": 8,
+      "preferred_line_length": 120,
+      "soft_wrap": "preferred_line_length",
+    },
+    "Markdown": {
+      "tab_size": 2,
+    },
+  },
+  "edit_predictions": {
+    "disabled_globs": ["**/*.*"],
+  },
+}
