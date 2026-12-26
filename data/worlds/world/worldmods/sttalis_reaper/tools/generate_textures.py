@@ -121,7 +121,7 @@ rect((32, 24, 39, 25), C["blood"])
 for x, y in ((4, 22), (7, 24), (18, 22), (29, 25), (22, 29), (26, 26), (38, 21)):
     rect((x, y, x + 1, y), C["blue"] if (x == 23) else C["bone_light"])
 
-im.save(f"{OUT}/sttalis_reaper_skin.png")
+# The playable atlas is generated separately by node tools/skin.cjs.
 im.convert("RGB").save(f"{OUT}/sttalis_reaper_preview_texture.png")
 
 # 512x512 emissive-style 3D atlas.
